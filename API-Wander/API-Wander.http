@@ -1,0 +1,6 @@
+@API_Wander_HostAddress = http://localhost:5156
+
+GET {{API_Wander_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
